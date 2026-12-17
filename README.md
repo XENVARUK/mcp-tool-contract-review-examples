@@ -52,10 +52,20 @@ If the owner confirms that `project` takes an ID, a precise description would be
 
 Copy the [blank review note](review-note.md) into a private review. Cite both sources, identify one input that exposes the conflict and ask the owner for a specific decision. Keep secrets and customer data out of public issues.
 
-## Reviewing several MCP tools with Codex?
+## Reviewing more than one tool?
 
-**XENVARUK Skills** offers MCP Contract Auditor for Codex. The skill guides Codex through local schemas, documentation and examples. Each finding connects the conflicting evidence to a severity assessment, what was checked, what remains unknown and a proposed fix.
+Use **MCP Tool Contract Auditor** to compare local schemas, docs and examples and turn each conflict into a finding with evidence, severity and a proposed fix. Keep integration testing separate. Only use files approved for your AI client.
 
-[See the sample finding and get MCP Contract Auditor for Codex on Gumroad](https://gum.co/u/hnibluta) · **US$19 once** · ZIP download · No subscription.
+Tested with Codex CLI 0.174.0 on three synthetic cases. Tested with GitHub Copilot CLI 1.0.128 on Mac Apple Silicon using MAI Code 2 Flash in read-only mode on synthetic examples. Four non-interactive sessions explicitly loaded the skill. No live MCP server was called and no files were modified. Claude Code was not tested. Other versions, models and configurations remain unverified.
 
-The recorded review used Codex CLI 0.174.0 on three synthetic cases. No live MCP server or API was tested. Claude Code and other versions are unverified. The skill cannot certify security, compliance or reliability. Use only material authorized for your Codex environment.
+The v0.1.0 ZIP’s README and license predate these tests. The Copilot result above qualifies their earlier statement about other interfaces. The same purchase includes a separate bilingual Copilot guide. Its interactive instructions adapt the tested workflow. The original license still applies.
+
+## Vous comparez plusieurs outils MCP ?
+
+Le Skill vous aide à relier chaque écart à ses sources, à évaluer sa gravité et à proposer une correction. Les tests d’intégration restent à réaliser séparément. Utilisez uniquement des fichiers autorisés pour votre client IA.
+
+Testé avec Codex CLI 0.174.0 sur trois cas synthétiques. Testé avec GitHub Copilot CLI 1.0.128 sur Mac Apple Silicon, avec MAI Code 2 Flash, en lecture seule sur exemples synthétiques. Le Skill a été chargé explicitement en mode non interactif pendant quatre sessions. Aucun serveur MCP réel appelé, aucun fichier modifié. Claude Code non testé. La compatibilité avec les autres versions, modèles et configurations reste à établir.
+
+Le README et la licence du ZIP v0.1.0 précèdent ces essais. Leur réserve sur les autres interfaces est à lire à la lumière du test Copilot décrit ici. La notice Copilot FR/EN est fournie séparément avec le même achat. Sa procédure interactive est une adaptation documentaire. La licence reste applicable.
+
+[Get the skill · Voir le Skill sur Gumroad](https://gum.co/u/hnibluta) · **US$19 once · 19 USD en une fois** · No subscription · Sans abonnement.
